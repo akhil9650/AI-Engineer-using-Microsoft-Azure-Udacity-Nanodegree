@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schema.cognitiveservices.azure.com/formrecognizer/2021-03-01/labels.json",
+	"document": "boarding-libby.pdf",
+	"labels": [
+		{
+			"label": "Passenger Name",
+			"value": [
+				{
+					"page": 1,
+					"text": "",
+					"boundingBoxes": [
+						[
+							0.1778207826260258,
+							0.25067271025904314,
+							0.4121330250247792,
+							0.25067271025904314,
+							0.4121330250247792,
+							0.2745791477321645,
+							0.1778207826260258,
+							0.2745791477321645
+						]
+					]
+				}
+			],
+			"labelType": "region"
+		}
+	]
+}

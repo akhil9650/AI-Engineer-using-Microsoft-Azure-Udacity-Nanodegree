@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schema.cognitiveservices.azure.com/formrecognizer/2021-03-01/labels.json",
+	"document": "boarding-sameer.pdf",
+	"labels": [
+		{
+			"label": "Flight Carrier",
+			"value": [
+				{
+					"page": 1,
+					"text": "",
+					"boundingBoxes": [
+						[
+							0.4093392539873616,
+							0.24905847721094254,
+							0.5165169713802408,
+							0.24905847721094254,
+							0.5165169713802408,
+							0.2758855503106836,
+							0.4093392539873616,
+							0.2758855503106836
+						]
+					]
+				}
+			],
+			"labelType": "region"
+		}
+	]
+}

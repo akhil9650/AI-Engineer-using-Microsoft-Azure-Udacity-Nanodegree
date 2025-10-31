@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schema.cognitiveservices.azure.com/formrecognizer/2021-03-01/labels.json",
+	"document": "boarding-james.pdf",
+	"labels": [
+		{
+			"label": "Flight From",
+			"value": [
+				{
+					"page": 1,
+					"text": "",
+					"boundingBoxes": [
+						[
+							0.7710716119628749,
+							0.2759128993118123,
+							0.9096491934500855,
+							0.2759128993118123,
+							0.9096491934500855,
+							0.29800529642397044,
+							0.7710716119628749,
+							0.29800529642397044
+						]
+					]
+				}
+			],
+			"labelType": "region"
+		}
+	]
+}

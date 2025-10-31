@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schema.cognitiveservices.azure.com/formrecognizer/2021-03-01/labels.json",
+	"document": "boarding-radha-s-kumar.pdf",
+	"labels": [
+		{
+			"label": "Flight Gate",
+			"value": [
+				{
+					"page": 1,
+					"text": "",
+					"boundingBoxes": [
+						[
+							0.1771773280620813,
+							0.4380865526605011,
+							0.2845656865873048,
+							0.4380865526605011,
+							0.2845656865873048,
+							0.5596746233005132,
+							0.1771773280620813,
+							0.5596746233005132
+						]
+					]
+				}
+			],
+			"labelType": "region"
+		}
+	]
+}
